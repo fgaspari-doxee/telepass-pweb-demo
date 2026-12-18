@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronica xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.2"
+                      versione="FPR12">
+   <FatturaElettronicaHeader>
+      <DatiTrasmissione>
+         <IdTrasmittente>
+            <IdPaese>IT</IdPaese>
+            <IdCodice>01234567897</IdCodice>
+         </IdTrasmittente>
+         <ProgressivoInvio>084512936T</ProgressivoInvio>
+         <FormatoTrasmissione>FPR12</FormatoTrasmissione>
+         <CodiceDestinatario>0000000</CodiceDestinatario>
+      </DatiTrasmissione>
+      <CedentePrestatore>
+         <DatiAnagrafici>
+            <IdFiscaleIVA>
+               <IdPaese>IT</IdPaese>
+               <IdCodice>01234567897</IdCodice>
+            </IdFiscaleIVA>
+            <Anagrafica>
+               <Denominazione>Telepass S.p.A.</Denominazione>
+            </Anagrafica>
+            <RegimeFiscale>RF01</RegimeFiscale>
+         </DatiAnagrafici>
+         <Sede>
+            <Indirizzo>Via Laurentina</Indirizzo>
+            <NumeroCivico>449</NumeroCivico>
+            <CAP>00142</CAP>
+            <Comune>Roma</Comune>
+            <Provincia>RM</Provincia>
+            <Nazione>IT</Nazione>
+         </Sede>
+      </CedentePrestatore>
+      <CessionarioCommittente>
+         <DatiAnagrafici>
+            <CodiceFiscale>RSSMRA80A01H501U</CodiceFiscale>
+            <Anagrafica>
+               <Denominazione>ROSSI MARIO</Denominazione>
+            </Anagrafica>
+         </DatiAnagrafici>
+         <Sede>
+            <Indirizzo>VIA APPIA NUOVA 123</Indirizzo>
+            <CAP>00179</CAP>
+            <Comune>ROMA</Comune>
+            <Provincia>RM</Provincia>
+            <Nazione>IT</Nazione>
+         </Sede>
+      </CessionarioCommittente>
+   </FatturaElettronicaHeader>
+   <FatturaElettronicaBody>
+      <DatiGenerali>
+         <DatiGeneraliDocumento>
+            <TipoDocumento>TD01</TipoDocumento>
+            <Divisa>EUR</Divisa>
+            <Data>2026-12-16</Data>
+            <Numero>000000084512936T</Numero>
+            <ImportoTotaleDocumento>21.84</ImportoTotaleDocumento>
+            <Causale>* Importi del canone e/o quota associativa mensile relativi ai cicli di fatturazione da Agosto 2026 a Ottobre 2026</Causale>
+            <Causale>** Importo del canone Telepass offerta TWIN relativo ai cicli di fatturazione da Agosto 2026 a Ottobre 2026</Causale>
+         </DatiGeneraliDocumento>
+      </DatiGenerali>
+      <DatiBeniServizi>
+         <DettaglioLinee>
+            <NumeroLinea>1</NumeroLinea>
+            <Descrizione>CANONE OPZIONE PREMIUM</Descrizione>
+            <Quantita>1.00</Quantita>
+            <PrezzoUnitario>5.65</PrezzoUnitario>
+            <PrezzoTotale>5.65</PrezzoTotale>
+            <AliquotaIVA>22.00</AliquotaIVA>
+         </DettaglioLinee>
+         <DettaglioLinee>
+            <NumeroLinea>2</NumeroLinea>
+            <Descrizione>CANONE TELEPASS OFFERTA TWIN **</Descrizione>
+            <Quantita>1.00</Quantita>
+            <PrezzoUnitario>2.66</PrezzoUnitario>
+            <PrezzoTotale>2.66</PrezzoTotale>
+            <AliquotaIVA>22.00</AliquotaIVA>
+         </DettaglioLinee>
+         <DettaglioLinee>
+            <NumeroLinea>3</NumeroLinea>
+            <Descrizione>CANONE TELEPASS. *</Descrizione>
+            <Quantita>1.00</Quantita>
+            <PrezzoUnitario>9.59</PrezzoUnitario>
+            <PrezzoTotale>9.59</PrezzoTotale>
+            <AliquotaIVA>22.00</AliquotaIVA>
+         </DettaglioLinee>
+         <DatiRiepilogo>
+            <AliquotaIVA>22.00</AliquotaIVA>
+            <ImponibileImporto>17.90</ImponibileImporto>
+            <Imposta>3.94</Imposta>
+            <EsigibilitaIVA>I</EsigibilitaIVA>
+         </DatiRiepilogo>
+      </DatiBeniServizi>
+      <DatiPagamento>
+         <CondizioniPagamento>TP02</CondizioniPagamento>
+         <DettaglioPagamento>
+            <ModalitaPagamento>MP19</ModalitaPagamento>
+            <DataScadenzaPagamento>2026-12-16</DataScadenzaPagamento>
+            <ImportoPagamento>21.84</ImportoPagamento>
+            <IstitutoFinanziario>BANCA ESEMPIO S.P.A.</IstitutoFinanziario>
+         </DettaglioPagamento>
+      </DatiPagamento>
+   </FatturaElettronicaBody>
+</p:FatturaElettronica>

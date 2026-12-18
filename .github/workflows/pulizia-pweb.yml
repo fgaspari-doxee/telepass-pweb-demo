@@ -1,0 +1,33 @@
+name: Pulizia pWeb scadute
+
+# Toglie dal sito (e dalla cronologia) le pWeb pubblicate da piu' di 72 ore. Vedi .github/scripts/pulizia_pweb.py
+on:
+  schedule:
+    - cron: "17 * * * *"   # ogni ora al minuto 17 (UTC); GitHub puo' partire con qualche minuto di ritardo
+  workflow_dispatch:        # avvio manuale dal tab Actions
+
+permissions:
+  contents: write           # sostituire il branch del sito
+  pages: write              # chiedere la ricostruzione di GitHub Pages
+
+concurrency:
+  group: pulizia-pweb
+  cancel-in-progress: false
+
+jobs:
+  pulizia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Rimuovi pWeb oltre 72 h
+        env:
+          TTL_HOURS: "72"
+          BRANCH: main
+        run: python3 .github/scripts/pulizia_pweb.py
+      - name: Ricostruisci GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || echo "richiesta build non riuscita (la build parte comunque dal push)"
